@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Download reinstall script
-curl -O https://pastekek.my.id/reinstall-main/reinstall.sh
+curl -O https://meditar.id/reinstall-main/reinstall.sh
 
 # Display menu
 display_menu() {
