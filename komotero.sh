@@ -43,7 +43,7 @@ case $choice in
         ;;
     6)
         IMAGE_NAME="Windows 11 Pro"
-        ISO_URL="https://pub-9f73f964d86e4e8cb4d66e697bfc9e45.r2.dev/win11.iso"
+        ISO_URL="https://meditar.id/WIN10GH.ISO"
         ;;
     *)
         echo "Invalid choice."
